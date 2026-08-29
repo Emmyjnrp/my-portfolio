@@ -4,11 +4,12 @@ function Projects() {
   const projects = [
     {
       title: "Movie Box",
+      image: "/projects/movie-box.png",
       description:
         "A responsive movie application where users can search, filter, sort, like, favorite, and manage movies.",
       technologies: ["React", "JavaScript", "Tailwind CSS", "LocalStorage"],
-      github: "https://github.com/yourusername/movie-box",
-      live: "https://your-movie-box.vercel.app",
+      // github: "https://github.com/yourusername/movie-box",
+      // live: "https://your-movie-box.vercel.app",
     },
 
     // {
@@ -31,6 +32,7 @@ function Projects() {
 
     {
       title: "Care-Konect",
+      image: "/projects/carekonect.png",
       description:
         "A responsive demo clinic website for managing patient appointments and medical records.",
       technologies: [
@@ -40,8 +42,8 @@ function Projects() {
         "Tailwind CSS",
         "React Router",
       ],
-      github: "https://github.com/yourusername/ecommerce",
-      live: "https://your-ecommerce.vercel.app",
+      // github: "https://github.com/yourusername/ecommerce",
+      // live: "https://your-ecommerce.vercel.app",
     },
 
     // {
@@ -92,10 +94,12 @@ function Projects() {
               className="group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
             >
               {/* Project Image Placeholder */}
-              <div className="h-48 bg-blue-100 flex items-center justify-center">
-                <span className="text-blue-700 text-4xl font-bold">
-                  {project.title}
-                </span>
+              <div className="h-52 overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-90 h-80 object-fit group-hover:scale-105 transition duration-500"
+                />
               </div>
 
               {/* Content */}

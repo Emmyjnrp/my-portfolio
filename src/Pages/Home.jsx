@@ -47,7 +47,11 @@ function Home() {
           {/* Right Side */}
           <div className="flex justify-center">
             <div className="w-72 h-72 md:w-96 md:h-96 rounded-2xl bg-blue-100 flex items-center justify-center">
-              <span className="text-blue-700 text-6xl font-bold">DEV</span>
+              <img
+                src="/profile.jpg"
+                alt="Frontend Developer"
+                className="w-full h-full object-cover rounded-2xl"
+              />
             </div>
           </div>
         </div>

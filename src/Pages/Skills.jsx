@@ -61,12 +61,12 @@ function Skills() {
         "Hosting projects, collaborating with developers, and managing repositories.",
       level: "Intermediate",
     },
-    {
-      name: "Node.js",
-      icon: <FaNodeJs />,
-      description: "Learning backend development and server-side JavaScript.",
-      level: "Beginner",
-    },
+    // {
+    //   name: "Node.js",
+    //   icon: <FaNodeJs />,
+    //   description: "Learning backend development and server-side JavaScript.",
+    //   level: "Beginner",
+    // },
     {
       name: "Vite",
       icon: <SiVite />,
@@ -74,12 +74,12 @@ function Skills() {
         "Using a fast modern development environment for React projects.",
       level: "Intermediate",
     },
-    {
-      name: "Firebase",
-      icon: <SiFirebase />,
-      description: "Exploring authentication, databases, and backend services.",
-      level: "Beginner",
-    },
+    // {
+    //   name: "Firebase",
+    //   icon: <SiFirebase />,
+    //   description: "Exploring authentication, databases, and backend services.",
+    //   level: "Beginner",
+    // },
   ];
 
   return (
