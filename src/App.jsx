@@ -1,15 +1,15 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Navbar from "./Components/Navbar";
+import Footer from "./Components/Footer";
 
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Experience from "./pages/Experience";
-import Skills from "./pages/Skills";
-import Projects from "./pages/Projects";
-import Achievements from "./pages/Achievements";
-import Contact from "./pages/Contact";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Experience from "./Pages/Experience";
+import Skills from "./Pages/Skills";
+import Projects from "./Pages/Projects";
+import Achievements from "./Pages/Achievements";
+import Contact from "./Pages/Contact";
 
 function App() {
   return (
