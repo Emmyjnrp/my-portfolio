@@ -8,24 +8,18 @@ function Projects() {
       description:
         "A responsive movie application where users can search, filter, sort, like, favorite, and manage movies.",
       technologies: ["React", "JavaScript", "Tailwind CSS", "LocalStorage"],
-      // github: "https://github.com/yourusername/movie-box",
-      // live: "https://your-movie-box.vercel.app",
-    },
 
-    // {
-    //   title: "Anti-Theft Website",
-    //   description:
-    //     "A modern website designed to provide information and awareness about anti-theft solutions for students and hostel residents.",
-    //   technologies: ["React", "JavaScript", "Tailwind CSS"],
-    //   github: "https://github.com/yourusername/anti-theft",
-    //   live: "https://your-anti-theft.vercel.app",
-    // },
+      // 👇 PUT YOUR REAL LINKS HERE
+      github: "https://github.com/yourusername/movie-box",
+      live: "https://your-movie-box.vercel.app",
+    },
 
     {
       title: "Developer Portfolio",
       description:
         "A responsive personal portfolio website showcasing my skills, projects, experience, and contact information.",
       technologies: ["React", "React Router", "Tailwind CSS"],
+
       github: "https://github.com/yourusername/portfolio",
       live: "https://your-portfolio.vercel.app",
     },
@@ -38,31 +32,16 @@ function Projects() {
       technologies: [
         "HTML",
         "CSS",
-        "JavaScript React",
+        "JavaScript",
+        "React",
         "Tailwind CSS",
         "React Router",
       ],
-      // github: "https://github.com/yourusername/ecommerce",
-      // live: "https://your-ecommerce.vercel.app",
+
+      // 👇 PUT YOUR REAL LINKS HERE
+      github: "https://github.com/yourusername/care-konect",
+      live: "https://your-care-konect.vercel.app",
     },
-
-    // {
-    //   title: "AI Chatbot",
-    //   description:
-    //     "An AI-powered chatbot interface designed to allow users to interact with an intelligent conversational system.",
-    //   technologies: ["React", "JavaScript", "API"],
-    //   github: "https://github.com/yourusername/ai-chatbot",
-    //   live: "https://your-chatbot.vercel.app",
-    // },
-
-    // {
-    //   title: "Weather Application",
-    //   description:
-    //     "A weather application that displays weather information based on a user's selected location.",
-    //   technologies: ["React", "JavaScript", "API"],
-    //   github: "https://github.com/yourusername/weather-app",
-    //   live: "https://your-weather.vercel.app",
-    // },
   ];
 
   return (
@@ -93,13 +72,19 @@ function Projects() {
               key={index}
               className="group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
             >
-              {/* Project Image Placeholder */}
+              {/* Project Image */}
               <div className="h-52 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-90 h-80 object-fit group-hover:scale-105 transition duration-500"
-                />
+                {project.image ? (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                ) : (
+                  <div className="w-full h-full bg-gray-200 flex items-center justify-center">
+                    <span className="text-gray-500">Project Preview</span>
+                  </div>
+                )}
               </div>
 
               {/* Content */}
@@ -125,27 +110,33 @@ function Projects() {
                 </div>
 
                 {/* Links */}
-                {/* <div className="flex gap-4 mt-6">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-gray-800 font-semibold hover:text-blue-700 transition"
-                  >
-                    <FaGithub />
-                    GitHub
-                  </a>
+                <div className="flex gap-4 mt-6">
+                  {/* GitHub */}
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 text-gray-800 font-semibold hover:text-blue-700 transition"
+                    >
+                      <FaGithub />
+                      GitHub
+                    </a>
+                  )}
 
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-blue-700 font-semibold hover:text-blue-900 transition"
-                  >
-                    <FaExternalLinkAlt />
-                    Live Demo
-                  </a>
-                </div> */}
+                  {/* Live Demo */}
+                  {project.live && (
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 text-blue-700 font-semibold hover:text-blue-900 transition"
+                    >
+                      <FaExternalLinkAlt />
+                      Live Demo
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           ))}

@@ -8,7 +8,7 @@ function Home() {
         <div className="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
           {/* Left Side */}
           <div>
-            <p className="text-blue-700 font-semibold text-lg mb-4">
+            <p className="text-blue-700 font-semibold text-lg mb-4 mt-4">
               FRONTEND DEVELOPER
             </p>
 
@@ -46,9 +46,9 @@ function Home() {
 
           {/* Right Side */}
           <div className="flex justify-center">
-            <div className="w-72 h-72 md:w-96 md:h-96 rounded-2xl bg-blue-100 flex items-center justify-center">
+            <div className="w-72 h-72 md:w-96 md:h-96 rounded-2xl bg-blue-100 flex items-center justify-center mb-4">
               <img
-                src="/profile.jpg"
+                src="/real.png"
                 alt="Frontend Developer"
                 className="w-full h-full object-cover rounded-2xl"
               />

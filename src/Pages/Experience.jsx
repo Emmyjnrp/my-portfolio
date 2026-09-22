@@ -95,7 +95,7 @@ function Experience() {
 
                 {/* Card */}
                 <div
-                  className={`ml-16 md:ml-0 w-full md:w-[45%] bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${
+                  className={`ml-14 md:ml-0 w-[calc(100%-3.5rem)] md:w-[45%] bg-white p-5 md:p-7 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 break-words ${
                     index % 2 === 0 ? "md:mr-auto" : "md:ml-auto"
                   }`}
                 >

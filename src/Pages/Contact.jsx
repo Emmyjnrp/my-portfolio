@@ -79,7 +79,7 @@ function Contact() {
                 <p className="text-gray-400 text-sm">Email</p>
 
                 <a
-                  href="mailto:your@email.com"
+                  href="ajierechukwuemeka@gmail.com"
                   className="hover:text-blue-400 transition"
                 >
                   ajierechukwuemeka@gmail.com
@@ -97,7 +97,7 @@ function Contact() {
                 <p className="text-gray-400 text-sm">Phone</p>
 
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+234 7025455307"
                   className="hover:text-blue-400 transition"
                 >
                   +234 7025455307
@@ -125,7 +125,7 @@ function Contact() {
               <div className="flex gap-4">
                 <a
                   href="https://github.com/Emmyjnrp"
-                  target="_blank"
+                  target="https://github.com/Emmyjnrp"
                   rel="noopener noreferrer"
                   className="w-11 h-11 rounded-lg bg-gray-800 flex items-center justify-center hover:bg-blue-700 transition"
                   aria-label="GitHub"
@@ -134,8 +134,8 @@ function Contact() {
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/blank for now"
-                  target="_blank"
+                  href="https://www.linkedin.com/in/ajiere-chukwuemeka-961267434/?isSelfProfile=true"
+                  target="https://www.linkedin.com/in/ajiere-chukwuemeka-961267434/?isSelfProfile=true"
                   rel="noopener noreferrer"
                   className="w-11 h-11 rounded-lg bg-gray-800 flex items-center justify-center hover:bg-blue-700 transition"
                   aria-label="LinkedIn"

@@ -24,7 +24,11 @@ function About() {
             {/* Image / Profile Area */}
             <div className="flex justify-center">
               <div className="w-72 h-80 md:w-96 md:h-96 bg-blue-100 rounded-2xl flex items-center justify-center">
-                <span className="text-blue-700 text-6xl font-bold">DEV</span>
+                <img
+                  src="/real.png"
+                  alt="Photo"
+                  className="w-full h-[70vh] object-cover rounded-2xl"
+                />
               </div>
             </div>
 

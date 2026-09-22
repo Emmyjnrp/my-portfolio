@@ -10,7 +10,7 @@ function Navbar() {
   }
 
   return (
-    <nav className="bg-white shadow-sm sticky top-0 z-50">
+    <nav className="bg-white text-white shadow-sm sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
         {/* Logo */}
         <Link
@@ -18,7 +18,11 @@ function Navbar() {
           onClick={closeMenu}
           className="text-2xl font-bold text-blue-700"
         >
-          DEV<span className="text-gray-900">.</span>
+          <img
+            src="/logo3.png"
+            alt="Navbarlogo"
+            className="h-10 w-10 shadow-2xl"
+          />
         </Link>
 
         {/* Desktop Navigation */}
